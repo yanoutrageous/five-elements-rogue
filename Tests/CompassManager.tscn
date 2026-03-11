@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://pjnj8w277v4"]
+
+[ext_resource type="Script" uid="uid://cu56dsjsl5to7" path="res://Tests/compass_manager.gd" id="1_24chl"]
+
+[node name="CompassManager" type="Node" unique_id=2384019]
+script = ExtResource("1_24chl")

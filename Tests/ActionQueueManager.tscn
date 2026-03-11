@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dyihffhab3ct7"]
+
+[ext_resource type="Script" uid="uid://bnht5tqrnqeel" path="res://Core/ActionQueue.gd" id="1_r3ct0"]
+
+[node name="ActionQueueManager" type="Node" unique_id=1751058155]
+script = ExtResource("1_r3ct0")

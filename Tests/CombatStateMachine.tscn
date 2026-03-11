@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bl2l86w0einx7"]
+
+[ext_resource type="Script" uid="uid://db2ml5nj3jlof" path="res://Systems/CombatStateMachine.gd" id="1_aj6sy"]
+
+[node name="CombatStateMachine" type="Node" unique_id=1075128398]
+script = ExtResource("1_aj6sy")

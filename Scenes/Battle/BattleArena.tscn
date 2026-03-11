@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dqok1d22ccg7c"]
+
+[ext_resource type="Script" uid="uid://bu0hvdkwmwrma" path="res://Scenes/Battle/battle_arena.gd" id="1_8ubrt"]
+
+[node name="BattleArena" type="Node2D" unique_id=1090739906]
+script = ExtResource("1_8ubrt")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1790395554]
+offset_right = 1155.0
+offset_bottom = 650.0
+color = Color(0.6853878, 0.19102907, 0.15659767, 1)
+
+[node name="EnemyZone" type="ColorRect" parent="." unique_id=819266639]
+offset_left = 895.0
+offset_top = 54.0
+offset_right = 1156.0
+offset_bottom = 582.0
+color = Color(0.49802262, 0.12854445, 0.11349612, 1)
+
+[node name="CompassVisual" type="Node2D" parent="." unique_id=464490145]
+
+[node name="ColorRect" type="ColorRect" parent="CompassVisual" unique_id=1465904521]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="CompassVisual" unique_id=301901129]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect3" type="ColorRect" parent="CompassVisual" unique_id=658211425]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect4" type="ColorRect" parent="CompassVisual" unique_id=804431539]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect5" type="ColorRect" parent="CompassVisual" unique_id=1947878896]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="." unique_id=1962808302]
+offset_left = 476.0
+offset_top = 550.0
+offset_right = 676.0
+offset_bottom = 610.0
+text = "[测试] 顺时针转动罗盘"
